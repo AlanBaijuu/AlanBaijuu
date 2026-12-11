@@ -80,6 +80,8 @@ and professional development in penetration testing.
 
 [![GitHub](https://img.shields.io/badge/GitHub-AlanBaijuu-181717?style=for-the-badge&logo=github)](https://github.com/AlanBaijuu)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Alan_Baiju-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](linkedin.com/in/alan-baiju-b7b321392)
+
 ---
 
 <div align="center">
